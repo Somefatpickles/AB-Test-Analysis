@@ -87,10 +87,9 @@ This analysis demonstrates how controlled experiments and statistical testing ca
 ```
 AB-Test-Analysis/
 │
-├── notebook.ipynb
-├── data/
-├── visuals/
+├── Analyze AB Test Results.ipynb
 ├── README.md
+├── ab_data.csv
 ```
 
 ---
